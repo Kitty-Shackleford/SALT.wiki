@@ -4,7 +4,7 @@
 
 > **CONFIRMED:** This Wiki describes public STABLE revision [`d42d2c7157eae71fb9dd8850a2d19704766d9756`](https://github.com/Kitty-Shackleford/SALT/tree/d42d2c7157eae71fb9dd8850a2d19704766d9756). Source code is the technical authority. Statements not verified against that revision are labeled `NEEDS REVIEW`.
 
-S.A.L.T. is a self-hosted web dashboard and Discord bot for administering Nitrado-hosted DayZ servers on Xbox, PlayStation, and PC. It combines server operations, Discord automation, player services, mission-file tooling, analytics, and optional AI-assisted configuration workflows.
+S.A.L.T. is a self-hosted web dashboard and Discord bot for administering Nitrado-hosted DayZ servers on Xbox, PlayStation, Switch, and PC. It combines server operations, Discord automation, player services, mission-file tooling, analytics, and optional AI-assisted configuration workflows.
 
 S.A.L.T. performs real provider and Discord actions. Start with dedicated test credentials and a non-production server whenever possible.
 
